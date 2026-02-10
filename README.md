@@ -2,7 +2,9 @@
 
 ## Description
 
-Show your support for FC Nantes with this canari-themed Matomo dashboard. Features the iconic yellow and green color palette, a transparent illustration of the Stade de la Beaujoire as a subtle background watermark, and custom graph colors matching the club identity.
+Show your support for FC Nantes with this unofficial fan-made canari-themed Matomo dashboard. Features the iconic yellow and green color palette, a transparent illustration of the Stade de la Beaujoire as a subtle background watermark, and custom graph colors matching the club identity.
+
+**Disclaimer:** This is an independent fan project. It is not affiliated with, endorsed by, or connected to FC Nantes in any way.
 
 ### Features
 

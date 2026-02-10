@@ -1,5 +1,7 @@
 # ThemeFCNantes Documentation
 
+> **Disclaimer:** This is an independent fan project. It is not affiliated with, endorsed by, or connected to FC Nantes in any way.
+
 ## Installation
 
 1. Copy the `ThemeFCNantes` folder to your Matomo `plugins/` directory

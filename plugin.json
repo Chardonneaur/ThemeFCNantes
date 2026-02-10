@@ -1,7 +1,7 @@
 {
     "name": "ThemeFCNantes",
-    "description": "A Matomo theme in FC Nantes canari yellow and green with a Stade de la Beaujoire background.",
-    "version": "1.1.0",
+    "description": "Unofficial fan-made Matomo theme inspired by FC Nantes, in canari yellow and green with a Stade de la Beaujoire background. Not affiliated with FC Nantes.",
+    "version": "1.1.1",
     "theme": true,
     "stylesheet": "stylesheets/main.less",
     "require": {
